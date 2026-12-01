@@ -46,6 +46,8 @@
 
 Open in Colab → **Runtime › Run all** → type a message in the **Try it** cell.
 
+**Demo app:** [open the demo notebook in Colab](https://colab.research.google.com/github/H7modi77/Project-NLP/blob/main/Notebook/SMS_Spam_Detection_Group9_Demo.ipynb), run all, and use the app at the end.
+
 ## 👥 Team
 
 **Mohammed Nasser Almarhoon** (team leader) · **Ali Zuhair Alsaffar**
